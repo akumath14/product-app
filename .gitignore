@@ -1,0 +1,73 @@
+# -------------------------
+# React / Node.js (products-ui)
+# -------------------------
+node_modules/
+/build/
+/dist/
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.DS_Store
+/*.log
+
+# debug
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# -------------------------
+# Spring Boot (backend)
+# -------------------------
+# Maven
+/target/
+**/target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# Gradle
+.gradle/
+build/
+!gradle-wrapper.jar
+
+# General
+*.class
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+*.log
+hs_err_pid*
+.recommenders
+
+# IDE files
+*.iml
+*.iws
+*.ipr
+.idea/
+.project
+.classpath
+.settings/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Spring Boot specific
+spring.log
+
+# by default, ignore package manager lock files if you want no churn in Java
+# but these may be tracked in some teams
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
